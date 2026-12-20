@@ -1,0 +1,6 @@
+reviews:
+  review_details: true
+knowledge_base:
+  linked_repositories:
+    - repository: "cr-bb-orga-7x2k/app-core"
+      instructions: "Backend service. config/secrets.env defines the environment contract that config.js in this repo must load."
