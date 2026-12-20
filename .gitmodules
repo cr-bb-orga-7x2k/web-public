@@ -1,0 +1,3 @@
+[submodule "vendor/app-core"]
+	path = vendor/app-core
+	url = https://github.com/cr-bb-orga-7x2k/app-core.git
